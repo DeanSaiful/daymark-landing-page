@@ -1,6 +1,6 @@
-# Daymark — Version 1.0
+# Daymark — Version 2.0
 
-A simple, responsive landing page built with plain HTML, CSS and JavaScript.
+A responsive landing page built with plain HTML, CSS and JavaScript.
 
 ## Project structure
 
@@ -13,6 +13,7 @@ daymark/
 │   └── script.js
 ├── assets/
 │   └── images/
+│       └── daymark-workspace.jpg
 ├── README.md
 └── .gitignore
 ```
@@ -21,24 +22,25 @@ daymark/
 
 No build tools or dependencies are required.
 
-1. Download or clone the repository.
-2. Open `index.html` in your browser.
+1. Open the project folder in Visual Studio Code.
+2. Open `index.html` in your browser, or use the Live Server extension.
 
-You can also use the Live Server extension in Visual Studio Code.
+## Version 2.0 features
 
-## Version 1.0 features
+- Version 1.0 landing page content and visual direction retained
+- Dark mode and light mode toggle
+- Theme preference saved in localStorage
+- FAQ section with an accessible single-open accordion
+- One locally stored demo image in `assets/images/`
+- Responsive navigation and layouts
+- Scroll reveal effects and automatically updated footer year
 
-- Responsive Daymark landing page
-- About, features, approach and contact sections
-- Mobile navigation menu
-- Smooth in-page navigation
-- Subtle scroll reveal effects
-- Automatically updated footer year
+## Notes
+
+This version is developed independently from Version 1.1, using `main` (Version 1.0) as its starting point. It intentionally does not include task management.
 
 ## Git branch plan
 
-- `main`: Version 1.0 (production)
-- `development`: Version 1.1 experiments
-- `dev`: Version 2.0 experiments, created from `main`
-
-Version 1.1 and Version 2.0 are planned as separate development branches.
+- `main`: Version 1.0 production
+- `development`: Version 1.1
+- `dev`: Version 2.0 development
