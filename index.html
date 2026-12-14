@@ -27,6 +27,10 @@
         <a href="#about">About</a>
         <a href="#features">Features</a>
         <a href="#approach">Our approach</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-label">Dark mode</span>
+        </button>
         <a class="nav-cta" href="#get-started">Get started <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
@@ -125,6 +129,34 @@
             <p>Celebrate steady progress, even when it happens one small step at a time.</p>
           </div>
         </article>
+      </div>
+    </section>
+
+
+    <section class="tasks-section section container" id="my-tasks">
+      <div class="tasks-heading reveal">
+        <div>
+          <p class="eyebrow">A little progress, every day</p>
+          <h2>Make space for<br><span>what matters.</span></h2>
+          <p class="section-copy">Keep the things you want to do in one simple place. Start small and take them one at a time.</p>
+        </div>
+        <div class="tasks-card">
+          <div class="tasks-card-header">
+            <div>
+              <span class="tasks-overline">YOUR DAILY LIST</span>
+              <h3>Today's tasks</h3>
+            </div>
+            <span class="tasks-spark" aria-hidden="true">✳</span>
+          </div>
+          <form class="task-form" id="task-form">
+            <label class="visually-hidden" for="task-input">Add a task</label>
+            <input id="task-input" name="task" type="text" maxlength="100" placeholder="What would you like to do?" autocomplete="off" required>
+            <button class="task-add-button" type="submit" aria-label="Add task">+</button>
+          </form>
+          <p class="task-message" id="task-message" aria-live="polite"></p>
+          <ul class="task-list" id="task-list" aria-label="Your tasks"></ul>
+          <p class="task-empty" id="task-empty">Your list is clear. Add one small thing to begin.</p>
+        </div>
       </div>
     </section>
 
